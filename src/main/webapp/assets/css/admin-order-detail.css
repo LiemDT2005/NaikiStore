@@ -1,0 +1,119 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Nov 11, 2025, 8:06:58 PM
+    Author     : Dang Thanh Liem - CE190697
+*/
+
+body {
+    background:#f9fafb;
+}
+.widget-box {
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.05);
+    padding:24px;
+}
+.db-breadcrumb {
+    margin-bottom: 16px;
+}
+.db-breadcrumb .breadcrumb-title {
+    font-weight:600;
+}
+.card {
+    border-radius:12px;
+    overflow:hidden;
+}
+.table td, .table th {
+    vertical-align: middle;
+}
+.badge {
+    font-size:.9rem;
+}
+.back-btn {
+    border-radius: 999px;
+}
+.product-img {
+    width:64px;
+    height:64px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+/* --- Product table makeover --- */
+.table-wrap {
+    overflow:auto;
+}
+.table-products {
+    min-width: 980px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+.table-products thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #f8f9fa;
+}
+.table-products tbody tr:hover {
+    background: #fcfdff;
+}
+.table-products .col-index {
+    width:64px;
+    text-align:center;
+    color:#6c757d;
+}
+.table-products .col-product {
+    min-width: 240px;
+}
+.table-products .col-color {
+    width: 140px;
+}
+.table-products .col-size  {
+    width: 120px;
+}
+.table-products .col-price {
+    width: 140px;
+    text-align: right;
+    white-space: nowrap;
+}
+.table-products .col-qty   {
+    width: 110px;
+    text-align: center;
+}
+.table-products .col-img   {
+    width: 112px;
+    text-align:center;
+}
+
+/* Color pill with swatch */
+.color-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border:1px solid #e9ecef;
+    padding:6px 10px;
+    border-radius: 999px;
+    background:#fff;
+}
+.color-swatch {
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:1px solid #dee2e6;
+    background:#f8f9fa;
+}
+.text-mono {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Subtotal row (optional) */
+.table-products tfoot td {
+    background:#f8f9fa;
+    font-weight: 700;
+}
+.table-products .tfoot-label {
+    text-align:right;
+}

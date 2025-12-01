@@ -1,0 +1,60 @@
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+
+    <welcome-file-list>
+        <welcome-file>home</welcome-file>
+    </welcome-file-list>
+    <!-- Admin Filter -->
+    <filter>
+        <filter-name>AdminFilter</filter-name>
+        <filter-class>filters.AdminFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AdminFilter</filter-name>
+        <url-pattern>/dashboard</url-pattern>
+        <url-pattern>/staff</url-pattern>
+    </filter-mapping>
+
+    <!-- Staff Filter -->
+    <filter>
+        <filter-name>StaffFilter</filter-name>
+        <filter-class>filters.StaffFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>StaffFilter</filter-name>
+        <url-pattern>/managevouchers</url-pattern>
+        <url-pattern>/managevoucherdetail</url-pattern>
+        <url-pattern>/addvoucher</url-pattern>
+        <url-pattern>/updatevoucher</url-pattern>
+        <url-pattern>/deletevoucher</url-pattern>
+        <url-pattern>/customers</url-pattern>
+        <url-pattern>/customerdetail</url-pattern>
+        <url-pattern>/updatecustomerstatus</url-pattern>
+        <url-pattern>/adminOrder</url-pattern>
+        <url-pattern>/adminOrderDetail</url-pattern>
+        <url-pattern>/profilemanager</url-pattern>    
+    </filter-mapping>
+
+    <!-- Customer Filter -->
+    <filter>
+        <filter-name>CustomerFilter</filter-name>
+        <filter-class>filters.CustomerFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>CustomerFilter</filter-name>
+        <url-pattern>/cart</url-pattern>
+        <url-pattern>/orderDetail</url-pattern>
+        <url-pattern>/order</url-pattern>
+        <url-pattern>/feedback</url-pattern>
+        <url-pattern>/profilecustomer</url-pattern>     
+    </filter-mapping>
+
+</web-app>
